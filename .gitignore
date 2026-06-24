@@ -1,0 +1,14 @@
+.idea/
+.vscode/
+*.iml
+*.log
+*.class
+target/
+__pycache__/
+.pytest_cache/
+.env
+.DS_Store
+data/raw/**/*.jsonl
+data/processed/**
+data/alerts/**
+data/checkpoints/**
